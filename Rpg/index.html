@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Extremo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>RPG Extremo 🔥</h1>
+
+        <div id="menu-inicial">
+            <input type="text" id="nome" placeholder="Digite o nome do seu herói">
+            <select id="classe">
+                <option value="Guerreiro">Guerreiro</option>
+                <option value="Mago">Mago</option>
+                <option value="Arqueiro">Arqueiro</option>
+                <option value="Ladino">Ladino</option>
+                <option value="Paladino">Paladino</option>
+                <option value="Bárbaro">Bárbaro</option>
+                <option value="Necromante">Necromante</option>
+                <option value="Xamã">Xamã</option>
+            </select>
+            <button onclick="iniciarJogo()">Iniciar Jogo</button>
+        </div>
+
+        <div id="jogo" style="display:none;">
+            <div id="status-jogador"></div>
+            <div id="status-inimigo"></div>
+            <div id="acoes">
+                <button onclick="ataque()">Ataque</button>
+                <button onclick="habilidade()">Habilidade</button>
+                <button onclick="usarPocao()">Poção</button>
+            </div>
+            <div id="mensagens"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
